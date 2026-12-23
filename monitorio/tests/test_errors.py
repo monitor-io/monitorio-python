@@ -9,7 +9,7 @@ FAKE_API_KEY = 'rest-api-key-123'
 APP_DATA = {
     'key': 'app_0123456789abcdef',
     'name': 'Billing API',
-    'ingest_key': 'ing_abc123', 'ingest_url': 'https://monitorio.link',
+    'ingest_key': 'ing_abc123', 'ingest_url': 'https://cronitor.link',
     'created': '2026-10-01T00:00:00Z',
     'updated': '2026-10-01T00:00:00Z',
 }
