@@ -212,7 +212,7 @@ class VersionTests(unittest.TestCase):
         with open(os.path.join(REPO_ROOT, 'setup.py')) as f:
             version = re.search(r"version='([^']+)'", f.read()).group(1)
         self.assertEqual(ingest.SDK_VERSION, version)
-        self.assertEqual(version, '4.13.0')
+        self.assertEqual(version, '4.13.1')
 
 
 class UrlTests(unittest.TestCase):
